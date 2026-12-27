@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ahmethacibalgil/spattershot/releases/download/v1.0.0/SpatterShot-1.0.0-windows-x86_64.zip",
-            "hash": "cbabedb344a32b559c0082c7169c10ea4d0f8953224b3b44d0754e81132fca90"
+            "hash": "3754c56aeaf9b075aff7f3c6023b04114bb8f7ef7757dcc7b88a216cbc13ab4c"
         }
     },
     "bin": "SpatterShot.exe",
