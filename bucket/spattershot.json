@@ -1,12 +1,12 @@
 {
-    "version": "1.1.4",
+    "version": "1.1.5",
     "description": "0-Network macOS & Windows GPU auto-redact screenshot studio",
     "homepage": "https://github.com/ahmethacibalgil/spattershot",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ahmethacibalgil/spattershot/releases/download/v1.1.4/SpatterShot-1.1.4-windows-x86_64.zip",
-            "hash": "0861482480fa88b2790eed8b6afed227fa721b4668d9447d5553c73796b10281"
+            "url": "https://github.com/ahmethacibalgil/spattershot/releases/download/v1.1.5/SpatterShot-1.1.5-windows-x86_64.zip",
+            "hash": "760952f5c46c008368ee15ad6abedcbbc49198dfcd645741af6ba96b464f289b"
         }
     },
     "bin": "SpatterShot.exe",
